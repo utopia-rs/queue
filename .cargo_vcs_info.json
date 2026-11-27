@@ -1,6 +1,6 @@
 {
   "git": {
-    "sha1": "06a6c8405283f413b55bdb0cc016caa9fc72b9af"
+    "sha1": "aea0acf79635b11a472a3c29d86a9ba3e24fcd81"
   },
   "path_in_vcs": "crates/utopia/queue"
 }

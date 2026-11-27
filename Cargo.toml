@@ -13,7 +13,7 @@
 edition = "2024"
 rust-version = "1.100"
 name = "utopia-queue"
-version = "0.1.0"
+version = "0.1.1"
 build = false
 publish = true
 autolib = false
@@ -33,6 +33,10 @@ category = "transport"
 name = "utopia_queue"
 path = "src/lib.rs"
 
+[[test]]
+name = "metrics"
+path = "tests/metrics.rs"
+
 [dependencies.async-nats]
 version = "0.53"
 
@@ -42,6 +46,11 @@ version = "1"
 [dependencies.futures-util]
 version = "0.3"
 features = ["std"]
+default-features = false
+
+[dependencies.opentelemetry]
+version = "0.33"
+features = ["metrics"]
 default-features = false
 
 [dependencies.serde]
@@ -71,6 +80,14 @@ version = "0.1.0"
 [dependencies.xxhash-rust]
 version = "0.8"
 features = ["xxh3"]
+
+[dev-dependencies.opentelemetry_sdk]
+version = "0.33"
+features = [
+    "metrics",
+    "testing",
+]
+default-features = false
 
 [dev-dependencies.tokio]
 version = "1"
